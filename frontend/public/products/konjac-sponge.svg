@@ -1,0 +1,21 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="400" fill="#FAF6F1"/>
+<defs>
+<linearGradient id="grad-konjac-sponge" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#E4D9C8" stop-opacity="1"/>
+<stop offset="1" stop-color="#E4D9C8" stop-opacity="0.72"/>
+</linearGradient>
+<linearGradient id="sheen-konjac-sponge" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+<stop offset="0.4" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<ellipse cx="200" cy="310" rx="90" ry="13" fill="#2B2723" opacity="0.10"/>
+<path d="M 200 90 C 270 90 300 150 290 200 C 320 230 300 280 260 285 C 240 300 180 300 155 282 C 110 275 95 225 125 195 C 105 150 140 90 200 90 Z" fill="url(#grad-konjac-sponge)"/>
+<path d="M 200 90 C 270 90 300 150 290 200 C 320 230 300 280 260 285 C 240 300 180 300 155 282 C 110 275 95 225 125 195 C 105 150 140 90 200 90 Z" fill="url(#sheen-konjac-sponge)"/>
+<circle cx="170" cy="150" r="4" fill="#4A5D45" opacity="0.5"/>
+<circle cx="220" cy="140" r="3" fill="#4A5D45" opacity="0.5"/>
+<circle cx="240" cy="190" r="4" fill="#4A5D45" opacity="0.5"/>
+<circle cx="180" cy="210" r="3" fill="#4A5D45" opacity="0.5"/>
+<text x="200" y="345" font-family="monospace" font-size="8" fill="#2B2723" text-anchor="middle">TOOL</text>
+</svg>

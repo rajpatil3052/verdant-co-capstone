@@ -1,0 +1,25 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="400" fill="#FAF6F1"/>
+<defs>
+<linearGradient id="grad-silicone-cleansing-brush" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#DCE3D3" stop-opacity="1"/>
+<stop offset="1" stop-color="#DCE3D3" stop-opacity="0.72"/>
+</linearGradient>
+<linearGradient id="sheen-silicone-cleansing-brush" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+<stop offset="0.4" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<ellipse cx="200" cy="355" rx="85" ry="13" fill="#2B2723" opacity="0.10"/>
+<ellipse cx="200" cy="160" rx="95" ry="90" fill="url(#grad-silicone-cleansing-brush)"/>
+<circle cx="170" cy="135" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="200" cy="125" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="230" cy="135" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="185" cy="160" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="215" cy="160" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="170" cy="185" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="200" cy="195" r="7" fill="#B8695A" opacity="0.85"/>
+<circle cx="230" cy="185" r="7" fill="#B8695A" opacity="0.85"/>
+<rect x="185" y="250" width="30" height="110" rx="14" fill="#2B2723" opacity="0.85"/>
+<text x="200" y="382" font-family="monospace" font-size="8" fill="#2B2723" text-anchor="middle">TOOL</text>
+</svg>
